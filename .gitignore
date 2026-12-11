@@ -1,0 +1,16 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# 비밀값 (API 키)
+.env
+
+# 벡터 DB (실행하면 다시 생긴다)
+data/qdrant/
