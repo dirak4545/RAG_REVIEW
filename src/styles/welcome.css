@@ -1,0 +1,25 @@
+/* 첫 화면: 환영 문구와 추천 질문 카드 */
+.welcome { margin: auto 0; text-align: center; animation: rise .4s ease both; }
+.hero {
+  display: grid; place-items: center; width: 4.5rem; height: 4.5rem; margin: 0 auto 1rem;
+  border-radius: 1.5rem; background: var(--gradient); color: #fff; font-size: 2rem;
+  box-shadow: 0 12px 28px rgb(255 90 70 / .35);
+  animation: float 3s ease-in-out infinite;
+}
+.welcome h2 { margin: 0 0 .35rem; font-size: 1.4rem; letter-spacing: -.02em; }
+.welcome > p { margin: 0 0 1.25rem; color: var(--muted); font-size: .9rem; }
+
+.cards { display: grid; grid-template-columns: 1fr 1fr; gap: .7rem; text-align: left; }
+.card {
+  display: flex; flex-direction: column; align-items: flex-start; gap: .3rem;
+  padding: .9rem; border: 1px solid var(--line); border-radius: 1.1rem;
+  background: var(--surface); box-shadow: var(--shadow); text-align: left; transition: .15s;
+}
+.card:active:not(:disabled) { transform: scale(.97); }
+.card:disabled { opacity: .5; }
+.card .emoji { font-size: 1.4rem; }
+.card strong { font-size: .9rem; }
+.card span:last-child { color: var(--muted); font-size: .78rem; line-height: 1.45; }
+
+@keyframes float { 50% { transform: translateY(-6px); } }
+@keyframes rise { from { opacity: 0; transform: translateY(10px); } }
